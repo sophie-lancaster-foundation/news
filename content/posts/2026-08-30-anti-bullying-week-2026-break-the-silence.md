@@ -1,9 +1,13 @@
 ---
-title: "Anti‑Bullying Week 2026: Break the Silence"
+title: 'Anti‑Bullying Week 2026: Break the Silence'
 date: 2026-08-30
-image: /assets/Break-The-Silence-news-image-705x1024.png
-image_alt: "Anti Bullying Week 2026: Break the Silence"
+image: /assets/uploads/New resource out now! (1).png
+image_alt: 'Anti Bullying Week 2026: Break the Silence'
+summary: Respect isn't just about how we treat people we agree with. It's about how we treat everyone. This Anti-Bullying Week, our free resource helps pupils explore respect, challenge unkind behaviour and understand how their actions can help create safer, more inclusive communities.
+link: ''
+draft: false
 ---
+
 Anti-Bullying Week takes place from Monday 16th to Friday 20th November, led across England, Wales and Northern Ireland by the Anti-Bullying Alliance. This year’s theme, Break the Silence, encourages children and young people to recognise the power of their voice to speak up, support others and help create environments where kindness is the norm, not the exception.
 
 At the Sophie Lancaster Foundation, we know that silence can allow unkind behaviour and prejudice to grow. Breaking that silence doesn’t always mean confrontation; it can be checking in on someone, telling a trusted adult, refusing to join in or simply showing kindness when it’s needed most. Respect isn’t something we practise only in school - it’s something we choose every day, even when we disagree with someone. Disagreement never gives permission for disrespect.
